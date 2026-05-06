@@ -1,0 +1,8 @@
+.idea/
+
+__pycache__/
+*.pyc
+.idea/
+
+input_data/03_operational/schedule/prepared/20_48_55_full.json
+input_data/03_operational/schedule/prepared/20_48_55_gap.json
