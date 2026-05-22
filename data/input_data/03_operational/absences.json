@@ -1,0 +1,1248 @@
+[
+  {
+    "tab_number": "6356",
+    "type": "sick",
+    "start_date": "2026-04-23",
+    "end_date": "2026-04-30",
+    "comment": "1"
+  },
+  {
+    "tab_number": "9302",
+    "type": "sick",
+    "start_date": "2026-04-28",
+    "end_date": "2026-05-06",
+    "comment": "2"
+  },
+  {
+    "tab_number": "9332",
+    "type": "sick",
+    "start_date": "2026-04-25",
+    "end_date": "2026-05-01",
+    "comment": "3"
+  },
+  {
+    "tab_number": "9419",
+    "type": "sick",
+    "start_date": "2026-04-26",
+    "end_date": "2026-05-04",
+    "comment": "4"
+  },
+  {
+    "tab_number": "10500",
+    "type": "sick",
+    "start_date": "2026-04-22",
+    "end_date": "2026-04-30",
+    "comment": "5"
+  },
+  {
+    "tab_number": "11751",
+    "type": "sick",
+    "start_date": "2026-04-21",
+    "end_date": "2026-05-02",
+    "comment": "6"
+  },
+  {
+    "tab_number": "11805",
+    "type": "sick",
+    "start_date": "2026-04-20",
+    "end_date": "2026-04-29",
+    "comment": "7"
+  },
+  {
+    "tab_number": "11834",
+    "type": "sick",
+    "start_date": "2026-04-22",
+    "end_date": "2026-04-29",
+    "comment": "8"
+  },
+  {
+    "tab_number": "12258",
+    "type": "sick",
+    "start_date": "2026-04-26",
+    "end_date": "2026-05-02",
+    "comment": "9"
+  },
+  {
+    "tab_number": "54040",
+    "type": "sick",
+    "start_date": "2026-04-27",
+    "end_date": "2026-05-16",
+    "comment": "10"
+  },
+  {
+    "tab_number": "54070",
+    "type": "sick",
+    "start_date": "2026-04-21",
+    "end_date": "2026-05-10",
+    "comment": "11"
+  },
+  {
+    "tab_number": "54394",
+    "type": "sick",
+    "start_date": "2026-04-22",
+    "end_date": "2026-05-09",
+    "comment": "12"
+  },
+  {
+    "tab_number": "54639",
+    "type": "sick",
+    "start_date": "2026-04-21",
+    "end_date": "2026-04-30",
+    "comment": "13"
+  },
+  {
+    "tab_number": "54740",
+    "type": "sick",
+    "start_date": "2026-04-25",
+    "end_date": "2026-05-06",
+    "comment": "14"
+  },
+  {
+    "tab_number": "54821",
+    "type": "sick",
+    "start_date": "2026-04-23",
+    "end_date": "2026-04-30",
+    "comment": "15"
+  },
+  {
+    "tab_number": "54829",
+    "type": "sick",
+    "start_date": "2026-04-20",
+    "end_date": "2026-05-01",
+    "comment": "16"
+  },
+  {
+    "tab_number": "54861",
+    "type": "sick",
+    "start_date": "2026-04-23",
+    "end_date": "2026-05-03",
+    "comment": "17"
+  },
+  {
+    "tab_number": "54935",
+    "type": "sick",
+    "start_date": "2026-04-26",
+    "end_date": "2026-05-03",
+    "comment": "18"
+  },
+  {
+    "tab_number": "60083",
+    "type": "sick",
+    "start_date": "2026-04-29",
+    "end_date": "2026-05-09",
+    "comment": "19"
+  },
+  {
+    "tab_number": "65009",
+    "type": "sick",
+    "start_date": "2026-04-28",
+    "end_date": "2026-05-12",
+    "comment": "20"
+  },
+  {
+    "tab_number": "65141",
+    "type": "sick",
+    "start_date": "2026-04-25",
+    "end_date": "2026-04-30",
+    "comment": "21"
+  },
+  {
+    "tab_number": "65151",
+    "type": "sick",
+    "start_date": "2026-04-26",
+    "end_date": "2026-05-06",
+    "comment": "22"
+  },
+  {
+    "tab_number": "65322",
+    "type": "sick",
+    "start_date": "2026-04-27",
+    "end_date": "2026-05-02",
+    "comment": "23"
+  },
+  {
+    "tab_number": "65455",
+    "type": "sick",
+    "start_date": "2026-04-21",
+    "end_date": "2026-04-30",
+    "comment": "24"
+  },
+  {
+    "tab_number": "65498",
+    "type": "sick",
+    "start_date": "2026-04-24",
+    "end_date": "2026-05-07",
+    "comment": "25"
+  },
+  {
+    "tab_number": "65517",
+    "type": "sick",
+    "start_date": "2026-04-21",
+    "end_date": "2026-05-03",
+    "comment": "26"
+  },
+  {
+    "tab_number": "9192",
+    "type": "sick",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "54985",
+    "type": "sick",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "10103",
+    "type": "sick",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "54020",
+    "type": "sick",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "54786",
+    "type": "sick",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "65096",
+    "type": "sick",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "54058",
+    "type": "sick",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "10365",
+    "type": "sick",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "65009",
+    "type": "sick",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "10500",
+    "type": "sick",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "13458",
+    "type": "sick",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "10907",
+    "type": "sick",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "53009",
+    "type": "sick",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "11620",
+    "type": "sick",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "5901",
+    "type": "sick",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "65544",
+    "type": "sick",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "54630",
+    "type": "sick",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "11443",
+    "type": "sick",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "65418",
+    "type": "sick",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "11274",
+    "type": "sick",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "54653",
+    "type": "sick",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "65282",
+    "type": "sick",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "54967",
+    "type": "sick",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "10791",
+    "type": "sick",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-07",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "65144",
+    "type": "sick",
+    "start_date": "2026-04-08",
+    "end_date": "2026-04-15",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "54598",
+    "type": "sick",
+    "start_date": "2026-04-08",
+    "end_date": "2026-04-15",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "54767",
+    "type": "sick",
+    "start_date": "2026-04-08",
+    "end_date": "2026-04-15",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "65277",
+    "type": "sick",
+    "start_date": "2026-04-08",
+    "end_date": "2026-04-15",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "9694",
+    "type": "sick",
+    "start_date": "2026-04-08",
+    "end_date": "2026-04-15",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "65571",
+    "type": "sick",
+    "start_date": "2026-04-08",
+    "end_date": "2026-04-15",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "11474",
+    "type": "sick",
+    "start_date": "2026-04-08",
+    "end_date": "2026-04-15",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "65391",
+    "type": "sick",
+    "start_date": "2026-04-08",
+    "end_date": "2026-04-15",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "65433",
+    "type": "sick",
+    "start_date": "2026-04-08",
+    "end_date": "2026-04-15",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "11834",
+    "type": "sick",
+    "start_date": "2026-04-08",
+    "end_date": "2026-04-15",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "11449",
+    "type": "sick",
+    "start_date": "2026-04-08",
+    "end_date": "2026-04-15",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "54380",
+    "type": "sick",
+    "start_date": "2026-04-08",
+    "end_date": "2026-04-15",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "54909",
+    "type": "sick",
+    "start_date": "2026-04-08",
+    "end_date": "2026-04-15",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "11794",
+    "type": "sick",
+    "start_date": "2026-04-08",
+    "end_date": "2026-04-15",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "37541",
+    "type": "sick",
+    "start_date": "2026-04-08",
+    "end_date": "2026-04-15",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "54985",
+    "type": "sick",
+    "start_date": "2026-04-08",
+    "end_date": "2026-04-15",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "54262",
+    "type": "sick",
+    "start_date": "2026-04-08",
+    "end_date": "2026-04-15",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "52994",
+    "type": "sick",
+    "start_date": "2026-04-08",
+    "end_date": "2026-04-15",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "65550",
+    "type": "sick",
+    "start_date": "2026-04-08",
+    "end_date": "2026-04-15",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "11751",
+    "type": "sick",
+    "start_date": "2026-04-08",
+    "end_date": "2026-04-15",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "54918",
+    "type": "sick",
+    "start_date": "2026-04-08",
+    "end_date": "2026-04-15",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "6356",
+    "type": "sick",
+    "start_date": "2026-04-08",
+    "end_date": "2026-04-15",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "65084",
+    "type": "sick",
+    "start_date": "2026-04-08",
+    "end_date": "2026-04-15",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "9496",
+    "type": "sick",
+    "start_date": "2026-04-16",
+    "end_date": "2026-04-23",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "11498",
+    "type": "sick",
+    "start_date": "2026-04-16",
+    "end_date": "2026-04-23",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "10480",
+    "type": "sick",
+    "start_date": "2026-04-16",
+    "end_date": "2026-04-23",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "65072",
+    "type": "sick",
+    "start_date": "2026-04-16",
+    "end_date": "2026-04-23",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "54786",
+    "type": "sick",
+    "start_date": "2026-04-16",
+    "end_date": "2026-04-23",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "65005",
+    "type": "sick",
+    "start_date": "2026-04-16",
+    "end_date": "2026-04-23",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "52994",
+    "type": "sick",
+    "start_date": "2026-04-16",
+    "end_date": "2026-04-23",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "65439",
+    "type": "sick",
+    "start_date": "2026-04-16",
+    "end_date": "2026-04-23",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "65496",
+    "type": "sick",
+    "start_date": "2026-04-16",
+    "end_date": "2026-04-23",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "9136",
+    "type": "sick",
+    "start_date": "2026-04-16",
+    "end_date": "2026-04-23",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "54413",
+    "type": "sick",
+    "start_date": "2026-04-16",
+    "end_date": "2026-04-23",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "65544",
+    "type": "sick",
+    "start_date": "2026-04-16",
+    "end_date": "2026-04-23",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "54944",
+    "type": "sick",
+    "start_date": "2026-04-16",
+    "end_date": "2026-04-23",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "9341",
+    "type": "sick",
+    "start_date": "2026-04-16",
+    "end_date": "2026-04-23",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "65331",
+    "type": "sick",
+    "start_date": "2026-04-16",
+    "end_date": "2026-04-23",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "65581",
+    "type": "sick",
+    "start_date": "2026-04-16",
+    "end_date": "2026-04-23",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "54869",
+    "type": "sick",
+    "start_date": "2026-04-16",
+    "end_date": "2026-04-23",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "65018",
+    "type": "sick",
+    "start_date": "2026-04-16",
+    "end_date": "2026-04-23",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "54870",
+    "type": "sick",
+    "start_date": "2026-04-16",
+    "end_date": "2026-04-23",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "65543",
+    "type": "sick",
+    "start_date": "2026-04-16",
+    "end_date": "2026-04-23",
+    "comment": "[Групповое назначение] sick"
+  },
+  {
+    "tab_number": "07060",
+    "type": "other",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-30",
+    "comment": "1 весь апрель"
+  },
+  {
+    "tab_number": "11534",
+    "type": "other",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-30",
+    "comment": "2 весь апрель"
+  },
+  {
+    "tab_number": "54139",
+    "type": "other",
+    "start_date": "2026-04-20",
+    "end_date": "2026-04-30",
+    "comment": "3"
+  },
+  {
+    "tab_number": "54215",
+    "type": "other",
+    "start_date": "2026-04-15",
+    "end_date": "2026-04-29",
+    "comment": "4"
+  },
+  {
+    "tab_number": "54244",
+    "type": "other",
+    "start_date": "2026-04-25",
+    "end_date": "2026-05-05",
+    "comment": "5"
+  },
+  {
+    "tab_number": "54380",
+    "type": "other",
+    "start_date": "2026-04-21",
+    "end_date": "2026-04-29",
+    "comment": "6"
+  },
+  {
+    "tab_number": "54437",
+    "type": "other",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-30",
+    "comment": "7"
+  },
+  {
+    "tab_number": "54737",
+    "type": "other",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-30",
+    "comment": "8"
+  },
+  {
+    "tab_number": "54856",
+    "type": "other",
+    "start_date": "2026-04-25",
+    "end_date": "2026-04-30",
+    "comment": "9"
+  },
+  {
+    "tab_number": "65343",
+    "type": "other",
+    "start_date": "2026-04-29",
+    "end_date": "2026-05-10",
+    "comment": "10"
+  },
+  {
+    "tab_number": "07048",
+    "type": "vacation",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-28",
+    "comment": "1"
+  },
+  {
+    "tab_number": "09063",
+    "type": "vacation",
+    "start_date": "2026-04-02",
+    "end_date": "2026-04-29",
+    "comment": "2"
+  },
+  {
+    "tab_number": "09310",
+    "type": "vacation",
+    "start_date": "2026-04-03",
+    "end_date": "2026-04-30",
+    "comment": "3"
+  },
+  {
+    "tab_number": "9322",
+    "type": "vacation",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-28",
+    "comment": "4"
+  },
+  {
+    "tab_number": "9397",
+    "type": "vacation",
+    "start_date": "2026-04-02",
+    "end_date": "2026-04-29",
+    "comment": "5"
+  },
+  {
+    "tab_number": "9432",
+    "type": "vacation",
+    "start_date": "2026-04-03",
+    "end_date": "2026-04-30",
+    "comment": "6"
+  },
+  {
+    "tab_number": "9442",
+    "type": "vacation",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-28",
+    "comment": "7"
+  },
+  {
+    "tab_number": "9446",
+    "type": "vacation",
+    "start_date": "2026-04-02",
+    "end_date": "2026-04-29",
+    "comment": "8"
+  },
+  {
+    "tab_number": "9454",
+    "type": "vacation",
+    "start_date": "2026-04-03",
+    "end_date": "2026-04-30",
+    "comment": "9"
+  },
+  {
+    "tab_number": "9740",
+    "type": "vacation",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-28",
+    "comment": "10"
+  },
+  {
+    "tab_number": "10233",
+    "type": "vacation",
+    "start_date": "2026-04-02",
+    "end_date": "2026-04-29",
+    "comment": "13"
+  },
+  {
+    "tab_number": "10325",
+    "type": "vacation",
+    "start_date": "2026-04-03",
+    "end_date": "2026-04-30",
+    "comment": "14"
+  },
+  {
+    "tab_number": "10484",
+    "type": "vacation",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-28",
+    "comment": "15"
+  },
+  {
+    "tab_number": "11155",
+    "type": "vacation",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-28",
+    "comment": "18"
+  },
+  {
+    "tab_number": "11841",
+    "type": "vacation",
+    "start_date": "2026-04-02",
+    "end_date": "2026-04-29",
+    "comment": "19"
+  },
+  {
+    "tab_number": "9925",
+    "type": "childcare",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "comment": "Отпуск по уходу за ребенком"
+  },
+  {
+    "tab_number": "10632",
+    "type": "childcare",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "comment": "Отпуск по уходу за ребенком"
+  },
+  {
+    "tab_number": "10929",
+    "type": "vacation",
+    "start_date": "2026-04-28",
+    "end_date": "2026-05-25",
+    "comment": "17"
+  },
+  {
+    "tab_number": "11924",
+    "type": "childcare",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "comment": "Отпуск по уходу за ребенком"
+  },
+  {
+    "tab_number": "54046",
+    "type": "vacation",
+    "start_date": "2026-04-03",
+    "end_date": "2026-04-30",
+    "comment": "23"
+  },
+  {
+    "tab_number": "37881",
+    "type": "childcare",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "comment": "Отпуск по уходу за ребенком"
+  },
+  {
+    "tab_number": "54213",
+    "type": "vacation",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-28",
+    "comment": "24"
+  },
+  {
+    "tab_number": "54316",
+    "type": "vacation",
+    "start_date": "2026-04-02",
+    "end_date": "2026-04-29",
+    "comment": "25"
+  },
+  {
+    "tab_number": "54392",
+    "type": "childcare",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "comment": "Отпуск по уходу за ребенком"
+  },
+  {
+    "tab_number": "54401",
+    "type": "childcare",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "comment": "Отпуск по уходу за ребенком"
+  },
+  {
+    "tab_number": "54460",
+    "type": "vacation",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-28",
+    "comment": "28"
+  },
+  {
+    "tab_number": "54753",
+    "type": "vacation",
+    "start_date": "2026-04-02",
+    "end_date": "2026-04-29",
+    "comment": "31"
+  },
+  {
+    "tab_number": "54784",
+    "type": "vacation",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-28",
+    "comment": "32"
+  },
+  {
+    "tab_number": "54810",
+    "type": "childcare",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "comment": "Отпуск по уходу за ребенком"
+  },
+  {
+    "tab_number": "54851",
+    "type": "vacation",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-28",
+    "comment": "34"
+  },
+  {
+    "tab_number": "54888",
+    "type": "vacation",
+    "start_date": "2026-04-02",
+    "end_date": "2026-04-29",
+    "comment": "35"
+  },
+  {
+    "tab_number": "54916",
+    "type": "childcare",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "comment": "Отпуск по уходу за ребенком"
+  },
+  {
+    "tab_number": "54997",
+    "type": "vacation",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-28",
+    "comment": "37"
+  },
+  {
+    "tab_number": "64051",
+    "type": "vacation",
+    "start_date": "2026-04-02",
+    "end_date": "2026-04-29",
+    "comment": "38"
+  },
+  {
+    "tab_number": "65019",
+    "type": "vacation",
+    "start_date": "2026-04-03",
+    "end_date": "2026-04-30",
+    "comment": "39"
+  },
+  {
+    "tab_number": "65041",
+    "type": "vacation",
+    "start_date": "2026-04-02",
+    "end_date": "2026-04-29",
+    "comment": "40"
+  },
+  {
+    "tab_number": "65087",
+    "type": "vacation",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-28",
+    "comment": "41"
+  },
+  {
+    "tab_number": "65158",
+    "type": "vacation",
+    "start_date": "2026-04-02",
+    "end_date": "2026-04-29",
+    "comment": "42"
+  },
+  {
+    "tab_number": "65233",
+    "type": "vacation",
+    "start_date": "2026-04-03",
+    "end_date": "2026-04-30",
+    "comment": "43"
+  },
+  {
+    "tab_number": "65493",
+    "type": "vacation",
+    "start_date": "2026-03-04",
+    "end_date": "2026-03-31",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "9116",
+    "type": "vacation",
+    "start_date": "2026-03-04",
+    "end_date": "2026-03-31",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "54309",
+    "type": "vacation",
+    "start_date": "2026-03-04",
+    "end_date": "2026-03-31",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "65392",
+    "type": "vacation",
+    "start_date": "2026-03-04",
+    "end_date": "2026-03-31",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "65000",
+    "type": "vacation",
+    "start_date": "2026-03-04",
+    "end_date": "2026-03-31",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "21479",
+    "type": "vacation",
+    "start_date": "2026-03-04",
+    "end_date": "2026-03-31",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "65574",
+    "type": "vacation",
+    "start_date": "2026-03-04",
+    "end_date": "2026-03-31",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "54774",
+    "type": "vacation",
+    "start_date": "2026-03-04",
+    "end_date": "2026-03-31",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "65120",
+    "type": "vacation",
+    "start_date": "2026-03-04",
+    "end_date": "2026-03-31",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "65152",
+    "type": "vacation",
+    "start_date": "2026-03-04",
+    "end_date": "2026-03-31",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "54876",
+    "type": "vacation",
+    "start_date": "2026-03-04",
+    "end_date": "2026-03-31",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "65529",
+    "type": "vacation",
+    "start_date": "2026-03-04",
+    "end_date": "2026-03-31",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "65494",
+    "type": "vacation",
+    "start_date": "2026-03-04",
+    "end_date": "2026-03-31",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "7048",
+    "type": "vacation",
+    "start_date": "2026-03-06",
+    "end_date": "2026-04-02",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "9063",
+    "type": "vacation",
+    "start_date": "2026-03-06",
+    "end_date": "2026-04-02",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "65005",
+    "type": "vacation",
+    "start_date": "2026-03-06",
+    "end_date": "2026-04-02",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "11677",
+    "type": "vacation",
+    "start_date": "2026-03-06",
+    "end_date": "2026-04-02",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "11832",
+    "type": "vacation",
+    "start_date": "2026-03-06",
+    "end_date": "2026-04-02",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "65577",
+    "type": "vacation",
+    "start_date": "2026-03-06",
+    "end_date": "2026-04-02",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "65202",
+    "type": "vacation",
+    "start_date": "2026-03-06",
+    "end_date": "2026-04-02",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "54870",
+    "type": "vacation",
+    "start_date": "2026-03-06",
+    "end_date": "2026-04-02",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "65543",
+    "type": "vacation",
+    "start_date": "2026-03-06",
+    "end_date": "2026-04-02",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "54856",
+    "type": "vacation",
+    "start_date": "2026-03-06",
+    "end_date": "2026-04-02",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "9441",
+    "type": "vacation",
+    "start_date": "2026-03-06",
+    "end_date": "2026-04-02",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "11316",
+    "type": "vacation",
+    "start_date": "2026-03-06",
+    "end_date": "2026-04-02",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "65577",
+    "type": "vacation",
+    "start_date": "2026-04-30",
+    "end_date": "2026-05-27",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "65043",
+    "type": "vacation",
+    "start_date": "2026-04-30",
+    "end_date": "2026-05-27",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "10233",
+    "type": "vacation",
+    "start_date": "2026-04-30",
+    "end_date": "2026-05-27",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "9354",
+    "type": "vacation",
+    "start_date": "2026-04-30",
+    "end_date": "2026-05-27",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "65572",
+    "type": "vacation",
+    "start_date": "2026-04-30",
+    "end_date": "2026-05-27",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "10363",
+    "type": "vacation",
+    "start_date": "2026-04-30",
+    "end_date": "2026-05-27",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "52994",
+    "type": "vacation",
+    "start_date": "2026-04-30",
+    "end_date": "2026-05-27",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "65153",
+    "type": "vacation",
+    "start_date": "2026-04-30",
+    "end_date": "2026-05-27",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "11641",
+    "type": "vacation",
+    "start_date": "2026-04-30",
+    "end_date": "2026-05-27",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "54877",
+    "type": "vacation",
+    "start_date": "2026-04-30",
+    "end_date": "2026-05-27",
+    "comment": "[Групповое назначение] vacation"
+  },
+  {
+    "tab_number": "55497",
+    "type": "vacation",
+    "start_date": "2026-04-30",
+    "end_date": "2026-05-27",
+    "comment": "[Групповое назначение] vacation"
+  }
+]
